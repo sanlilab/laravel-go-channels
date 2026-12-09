@@ -1,4 +1,4 @@
 {
   "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
-  "paths": ["./telegram/skills", "./discord/skills"]
+  "paths": ["./telegram/skills", "./discord/skills", "./fcm/skills"]
 }

@@ -5,6 +5,7 @@ updates:
     directories:
       - /telegram
       - /discord
+      - /fcm
     schedule:
       interval: weekly
     # Libraries wait two weeks, as AGENTS.md asks. Security updates ignore the wait, and the
