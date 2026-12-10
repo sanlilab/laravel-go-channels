@@ -3,7 +3,7 @@ module github.com/sanlilab/laravel-go-channels/telegram
 go 1.27
 
 require (
-	github.com/go-telegram/bot v1.30.0
+	github.com/go-telegram/bot v1.31.0
 	go.laravel.com v0.3.0
 )
 
