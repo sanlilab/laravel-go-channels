@@ -54,7 +54,7 @@ Before anything is sent or queued, `Validate` rejects messages Telegram would re
 
 ## Library
 
-The channel builds its `sendMessage` requests and reads Telegram's errors with [`github.com/go-telegram/bot`](https://github.com/go-telegram/bot) v1.30.0. It is the most used actively maintained Bot API client for Go (about 1,900 stars, releases every few weeks), has no dependencies of its own, keeps the full Bot API's types current, and reports Telegram's `migrate_to_chat_id` and `retry_after` as typed errors. It takes any HTTP client, so the channel hands it Laravel's: requests share the application's tracing, logging, and `httpclienttest` fakes, with the token-bearing URL path redacted. v1.30.0 is the newest release at least two weeks old.
+The channel builds its `sendMessage` requests and reads Telegram's errors with [`github.com/go-telegram/bot`](https://github.com/go-telegram/bot) v1.31.0. It is the most used actively maintained Bot API client for Go (about 1,900 stars, releases every few weeks), has no dependencies of its own, keeps the full Bot API's types current, and reports Telegram's `migrate_to_chat_id` and `retry_after` as typed errors. It takes any HTTP client, so the channel hands it Laravel's: requests share the application's tracing, logging, and `httpclienttest` fakes, with the token-bearing URL path redacted. v1.31.0 is the newest release at least two weeks old.
 
 ## Documentation
 
