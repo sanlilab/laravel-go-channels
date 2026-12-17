@@ -5,7 +5,7 @@ go 1.27
 require (
 	github.com/disgoorg/disgo v0.20.0
 	github.com/disgoorg/snowflake/v2 v2.0.3
-	go.laravel.com v0.3.0
+	go.laravel.com v0.4.0
 )
 
 require (
