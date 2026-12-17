@@ -3,7 +3,7 @@ module github.com/sanlilab/laravel-go-channels/fcm
 go 1.27
 
 require (
-	go.laravel.com v0.3.0
+	go.laravel.com v0.4.0
 	golang.org/x/oauth2 v0.38.0
 )
 
