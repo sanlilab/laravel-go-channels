@@ -22,7 +22,7 @@ A notification builds one `webpush.Message` for each notifiable that receives it
 Add a `webpush.Message` to the `Channels` of the notification's `Messages`. Laravel finds the Web Push channel by the message's type:
 
 ```go
-func (n DeployFinished) Messages(s *models.PushSubscription) (notification.Messages, error) {
+func (n DeployFinished) Messages(ctx context.Context, s *models.PushSubscription) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			webpush.Message{

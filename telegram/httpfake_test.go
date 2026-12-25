@@ -1,6 +1,7 @@
 package telegram_test
 
 import (
+	"context"
 	"errors"
 	"strings"
 	"testing"
@@ -42,7 +43,7 @@ func TestAFakedRefusalIsRejected(t *testing.T) {
 
 type importFinished struct{}
 
-func (importFinished) Messages(notification.Routes) (notification.Messages, error) {
+func (importFinished) Messages(context.Context, notification.Routes) (notification.Messages, error) {
 	return notification.Messages{Channels: []any{telegram.Message{Text: "Imported."}}}, nil
 }
 

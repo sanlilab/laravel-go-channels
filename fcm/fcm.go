@@ -6,7 +6,7 @@
 //
 //	Packages: []laravel.Package{fcm.New()},
 //
-//	func (n InvoicePaid) Messages(device *models.Device) (notification.Messages, error) {
+//	func (n InvoicePaid) Messages(ctx context.Context, device *models.Device) (notification.Messages, error) {
 //		return notification.Messages{
 //			Channels: []any{fcm.Message{Notification: fcm.Notification{Title: "Invoice paid", Body: "Invoice #42 is paid."}}},
 //		}, nil

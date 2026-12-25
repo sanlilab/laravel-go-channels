@@ -6,7 +6,7 @@
 //
 //	Packages: []laravel.Package{discord.New()},
 //
-//	func (n InvoicePaid) Messages(user *models.User) (notification.Messages, error) {
+//	func (n InvoicePaid) Messages(ctx context.Context, user *models.User) (notification.Messages, error) {
 //		return notification.Messages{
 //			Channels: []any{discord.Message{Content: fmt.Sprintf("Invoice #%d is paid.", n.InvoiceID)}},
 //		}, nil

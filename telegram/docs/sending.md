@@ -28,6 +28,7 @@ Add a `telegram.Message` to the `Channels` of the notification's `Messages`. Lar
 package notifications
 
 import (
+	"context"
 	"fmt"
 
 	"go.laravel.com/notification"
@@ -42,7 +43,7 @@ type DeployFinished struct {
 	DeployURL string
 }
 
-func (n DeployFinished) Messages(user *models.User) (notification.Messages, error) {
+func (n DeployFinished) Messages(ctx context.Context, user *models.User) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			telegram.Message{
@@ -162,7 +163,7 @@ A queued Telegram message is its own job, on the default queue connection and qu
 A notifiable receives the Telegram message whenever `Messages` adds one and its `TelegramRoute` returns a chat. To let users opt out, leave the message out of `Channels` for them:
 
 ```go
-func (n DeployFinished) Messages(user *models.User) (notification.Messages, error) {
+func (n DeployFinished) Messages(ctx context.Context, user *models.User) (notification.Messages, error) {
 	var messages notification.Messages
 	if user.TelegramAlerts {
 		messages.Channels = append(messages.Channels, telegram.Message{Text: fmt.Sprintf("Deploy #%d finished.", n.DeployID)})

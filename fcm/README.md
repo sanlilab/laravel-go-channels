@@ -32,7 +32,7 @@ func (d *Device) FCMRoute() fcm.Route {
 	return fcm.Route{Token: d.FCMToken}
 }
 
-func (n InvoicePaid) Messages(device *models.Device) (notification.Messages, error) {
+func (n InvoicePaid) Messages(ctx context.Context, device *models.Device) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			fcm.Message{

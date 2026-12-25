@@ -1,6 +1,7 @@
 package fcm_test
 
 import (
+	"context"
 	"crypto/rand"
 	"crypto/rsa"
 	"crypto/x509"
@@ -34,7 +35,7 @@ type invoicePaid struct {
 	message fcm.Message
 }
 
-func (n invoicePaid) Messages(device) (notification.Messages, error) {
+func (n invoicePaid) Messages(context.Context, device) (notification.Messages, error) {
 	return notification.Messages{Channels: []any{n.message}}, nil
 }
 

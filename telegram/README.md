@@ -36,7 +36,7 @@ func (u *User) TelegramRoute() telegram.Route {
 	return telegram.Route{ChatID: *u.TelegramChatID}
 }
 
-func (n DeployFinished) Messages(user *models.User) (notification.Messages, error) {
+func (n DeployFinished) Messages(ctx context.Context, user *models.User) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			telegram.Message{

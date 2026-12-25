@@ -36,7 +36,7 @@ func (t *Team) DiscordRoute() discord.Route {
 	return discord.Route{Webhook: *t.DiscordWebhookURL}
 }
 
-func (n InvoicePaid) Messages(team *models.Team) (notification.Messages, error) {
+func (n InvoicePaid) Messages(ctx context.Context, team *models.Team) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			discord.Message{

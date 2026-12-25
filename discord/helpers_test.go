@@ -1,6 +1,7 @@
 package discord_test
 
 import (
+	"context"
 	"encoding/json"
 	"io"
 	"net/http"
@@ -31,7 +32,7 @@ type invoicePaid struct {
 	message discord.Message
 }
 
-func (n invoicePaid) Messages(user) (notification.Messages, error) {
+func (n invoicePaid) Messages(context.Context, user) (notification.Messages, error) {
 	return notification.Messages{Channels: []any{n.message}}, nil
 }
 

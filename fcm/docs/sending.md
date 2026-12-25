@@ -20,7 +20,7 @@ A notification builds one `fcm.Message` for each notifiable that receives it. Th
 Add an `fcm.Message` to the `Channels` of the notification's `Messages`. Laravel finds the FCM channel by the message's type:
 
 ```go
-func (n InvoicePaid) Messages(device *models.Device) (notification.Messages, error) {
+func (n InvoicePaid) Messages(ctx context.Context, device *models.Device) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			fcm.Message{
@@ -87,7 +87,7 @@ A queued FCM message is its own job, on the default queue connection and queue u
 A notifiable receives the FCM message whenever `Messages` adds one and its `FCMRoute` returns a route. To let users opt out of push notifications, leave the message out of `Channels` for them:
 
 ```go
-func (n InvoicePaid) Messages(user *models.User) (notification.Messages, error) {
+func (n InvoicePaid) Messages(ctx context.Context, user *models.User) (notification.Messages, error) {
 	var messages notification.Messages
 	if user.PushAlerts {
 		messages.Channels = append(messages.Channels, fcm.Message{Notification: &fcm.Notification{Title: "Invoice paid"}})

@@ -1,6 +1,7 @@
 package webpush_test
 
 import (
+	"context"
 	"crypto/aes"
 	"crypto/cipher"
 	"crypto/ecdh"
@@ -37,7 +38,7 @@ type deployFinished struct {
 	message webpush.Message
 }
 
-func (n deployFinished) Messages(browser) (notification.Messages, error) {
+func (n deployFinished) Messages(context.Context, browser) (notification.Messages, error) {
 	return notification.Messages{Channels: []any{n.message}}, nil
 }
 

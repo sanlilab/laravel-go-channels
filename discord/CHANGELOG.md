@@ -4,4 +4,4 @@ Notable changes to `github.com/sanlilab/laravel-go-channels/discord`. Releases a
 
 ## 0.1.0 (Unreleased)
 
-- The `discord` notification channel for Laravel Go 0.3: content and rich embeds through incoming webhooks, the configured webhook, or a bot posting to channels and direct messages, with permanent errors for Discord's refusals.
+- The `discord` notification channel for Laravel Go 0.5: content and rich embeds through incoming webhooks, the configured webhook, or a bot posting to channels and direct messages, with permanent errors for Discord's refusals.

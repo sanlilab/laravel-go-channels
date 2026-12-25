@@ -32,7 +32,7 @@ func (s *PushSubscription) WebPushSubscription() webpush.Subscription {
 	return webpush.Subscription{Endpoint: s.Endpoint, Keys: webpush.Keys{P256dh: s.P256dh, Auth: s.Auth}}
 }
 
-func (n DeployFinished) Messages(s *models.PushSubscription) (notification.Messages, error) {
+func (n DeployFinished) Messages(ctx context.Context, s *models.PushSubscription) (notification.Messages, error) {
 	return notification.Messages{
 		Channels: []any{
 			webpush.Message{

@@ -1,6 +1,7 @@
 package telegram_test
 
 import (
+	"context"
 	"io"
 	"net/http"
 	"net/http/httptest"
@@ -27,7 +28,7 @@ type deployFinished struct {
 	message telegram.Message
 }
 
-func (n deployFinished) Messages(user) (notification.Messages, error) {
+func (n deployFinished) Messages(context.Context, user) (notification.Messages, error) {
 	return notification.Messages{Channels: []any{n.message}}, nil
 }
 

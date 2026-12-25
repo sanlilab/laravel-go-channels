@@ -7,7 +7,7 @@
 //
 //	Packages: []laravel.Package{webpush.New()},
 //
-//	func (n DeployFinished) Messages(s *models.PushSubscription) (notification.Messages, error) {
+//	func (n DeployFinished) Messages(ctx context.Context, s *models.PushSubscription) (notification.Messages, error) {
 //		return notification.Messages{
 //			Channels: []any{webpush.Message{Title: "Deploy finished", Body: "forge-1 is live."}},
 //		}, nil

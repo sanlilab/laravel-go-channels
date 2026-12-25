@@ -4,4 +4,4 @@ Notable changes to `github.com/sanlilab/laravel-go-channels/fcm`. Releases are t
 
 ## 0.1.0 (Unreleased)
 
-- The `fcm` notification channel for Laravel Go 0.3: FCM HTTP v1 messages to registration tokens, topics, and conditions, with Android, APNs, and web push options, a service account key or Google's default credentials, and permanent errors for FCM's refusals.
+- The `fcm` notification channel for Laravel Go 0.5: FCM HTTP v1 messages to registration tokens, topics, and conditions, with Android, APNs, and web push options, a service account key or Google's default credentials, and permanent errors for FCM's refusals.

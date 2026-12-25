@@ -6,7 +6,7 @@
 //
 //	Packages: []laravel.Package{telegram.New()},
 //
-//	func (n DeployFinished) Messages(user *models.User) (notification.Messages, error) {
+//	func (n DeployFinished) Messages(ctx context.Context, user *models.User) (notification.Messages, error) {
 //		return notification.Messages{
 //			Channels: []any{telegram.Message{Text: fmt.Sprintf("Deploy #%d finished.", n.DeployID)}},
 //		}, nil

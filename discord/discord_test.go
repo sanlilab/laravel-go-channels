@@ -119,7 +119,7 @@ func TestAConfiguredRoutePostsToDiscordWebhookURL(t *testing.T) {
 
 type opsAlert struct{}
 
-func (opsAlert) Messages(notification.Routes) (notification.Messages, error) {
+func (opsAlert) Messages(context.Context, notification.Routes) (notification.Messages, error) {
 	return notification.Messages{Channels: []any{discord.Message{Content: "Import finished."}}}, nil
 }
 
